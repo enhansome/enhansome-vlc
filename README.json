@@ -78,7 +78,7 @@
             "open_issues": 0,
             "owner": "spmn",
             "repo": "vlc-win10smtc",
-            "stars": 149,
+            "stars": 150,
             "topics": [
               "media",
               "plugin",
@@ -356,7 +356,7 @@
             "open_issues": 1,
             "owner": "videolan",
             "repo": "libvlcsharp",
-            "stars": 1832,
+            "stars": 1834,
             "topics": [
               "dotnet",
               "libvlc",
@@ -570,7 +570,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:25:16.297Z",
+    "last_updated": "2026-11-29T16:31:46.290Z",
     "original_repository_info": {
       "archived": false,
       "description": "👻 A curated list of awesome VLC and LibVLC resources. ",
