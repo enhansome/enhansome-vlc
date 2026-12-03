@@ -356,7 +356,7 @@
             "open_issues": 1,
             "owner": "videolan",
             "repo": "libvlcsharp",
-            "stars": 1834,
+            "stars": 1836,
             "topics": [
               "dotnet",
               "libvlc",
@@ -570,7 +570,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T05:01:21.214Z",
+    "last_updated": "2026-12-03T09:27:44.316Z",
     "original_repository_info": {
       "archived": false,
       "description": "👻 A curated list of awesome VLC and LibVLC resources. ",
